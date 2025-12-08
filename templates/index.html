@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Visualization</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        form p {
+            margin: 8px 0;
+        }
+        img {
+            margin-top: 20px;
+            max-width: 800px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Data Visualization</h1>
+
+    <form method="post" enctype="multipart/form-data">
+        <p>
+            <label>Select CSV file:</label>
+            <input type="file" name="data_file" accept=".csv" required>
+        </p>
+
+        <p>
+            <label>Select chart type:</label>
+            <select name="chart_type" required>
+                <option value="bar">Bar Chart</option>
+                <option value="line">Line Chart</option>
+                <option value="pie">Pie Chart</option>
+                <option value="hist">Histogram</option>
+                <option value="scatter">Scatter Plot</option>
+                <option value="box">Box Plot</option>
+                <option value="area">Area Chart</option>
+                <option value="heatmap">Heatmap</option>
+                <option value="bubble">Bubble Chart</option>
+                <option value="dashboard">Dashboard (Multi-chart)</option>
+            </select>
+        </p>
+
+        <p>
+            <button type="submit">Upload &amp; Generate Chart</button>
+        </p>
+    </form>
+
+    {% if chart_url %}
+        <h2>Generated Chart:</h2>
+        <img src="{{ chart_url }}" alt="Chart">
+    {% endif %}
+</body>
+</html>

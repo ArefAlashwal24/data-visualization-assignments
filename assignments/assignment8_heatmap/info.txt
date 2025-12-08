@@ -1,0 +1,3 @@
+Chart type: Heatmap
+Data file: heatmap.csv
+Tools: Python, Flask, Matplotlib, HTML

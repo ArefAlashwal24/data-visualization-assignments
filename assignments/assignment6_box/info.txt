@@ -1,0 +1,3 @@
+Chart type: Box Plot
+Data file: box.csv
+Tools: Python, Flask, Matplotlib, HTML

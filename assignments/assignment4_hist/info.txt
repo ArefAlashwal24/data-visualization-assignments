@@ -1,0 +1,3 @@
+Chart type: Histogram
+Data file: bar_pie_hist.csv
+Tools: Python, Flask, Matplotlib, HTML

@@ -1,0 +1,3 @@
+Chart type: Bubble Chart
+Data file: bubble.csv
+Tools: Python, Flask, Matplotlib, HTML

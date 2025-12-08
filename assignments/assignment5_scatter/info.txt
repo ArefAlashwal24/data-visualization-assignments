@@ -1,0 +1,3 @@
+Chart type: Scatter Plot
+Data file: line_scatter.csv
+Tools: Python, Flask, Matplotlib, HTML
